@@ -1,0 +1,12 @@
+GitHub owner: onlylovehuan
+GitHub repo: sing-box-one-liner
+Visibility: public
+Remote URL: https://github.com/onlylovehuan/sing-box-one-liner.git
+
+Local path:
+C:\Users\xinxi-xb\Nutstore\1\我的坚果云\SAAME\PycharmProjects\sing-box-one-liner
+
+Important files:
+- README.md
+- install-sing-box-hy2.sh
+- one-liner.txt
